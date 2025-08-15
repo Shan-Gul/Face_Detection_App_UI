@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Management</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h3><i class="fas me-2"></i>Face Detection</h3>
+      <a href="login.html" class="btn btn-secondary">
+        <i class="fas fa-arrow-left me-1"></i>Back
+      </a>
+    </div>
+
+    <div class="card shadow mb-4">
+  <div class="card-header">
+    <h5 class="mb-0"><i class="fas fa-plus me-2"></i>Face Detection</h5>
+  </div>
+  <div class="card-body">
+    <form id="faceDetectionForm">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label for="NucleusId" class="form-label">Employee ID</label>
+          <input
+            type="text"
+            id="NucleusId"
+            name="NucleusId"
+            class="form-control-1"
+            required
+          />
+        </div>
+      </div>
+      <button type="submit" class="btn-orange">
+        <i class="fas fa-plus me-1"></i>Start
+      </button>
+    </form>
+
+    <!-- Camera Box -->
+    <div class="mt-4 text-center">
+      <video id="cameraBox" width="480" height="360" autoplay playsinline style="border: 2px solid #ddd; border-radius: 10px;"></video>
+    </div>
+  </div>
+</div>
+
+</body>
+
+</html>
